@@ -70,45 +70,6 @@
 
 ---
 
-## 📌 Projects
-
-### 🤖 Agentic RAG System
-RAG • Python • LLMs • ChromaDB • LangChain • Streamlit
-
-AI-powered Retrieval-Augmented Generation system for intelligent query handling and contextual responses.
-
----
-
-### 🚗 Intelligent Vehicle Monitoring System
-Python • Arduino • MPU6050 • HTML • CSS • CoolTerm-IDE
-
-Telematics-based system to monitor driver behavior, analyze motion data, and improve driving safety.
-
----
-
-### 🛒 VidsCommerce Platform
-React.js • Node.js • PostgreSQL • Facebook API • Full Stack • E-Commerce
-
-Shoppable reels-based e-commerce platform combining content and commerce.
-
----
-
-### 📚 Library Management System
-Python • SQLite • HTML • CSS • Database Management
-
-System for managing books, users, and issue/return workflows.
-
----
-
-### 🎬 Movie Recommendation System
-Python • Machine Learning • Data Analytics 
-
-Recommendation system using machine learning and user preference analysis.
-
-###
-
----
-
 ## 📈 Currently Exploring
 
 * Advanced RAG Architectures
@@ -116,17 +77,6 @@ Recommendation system using machine learning and user preference analysis.
 * AWS Cloud & DevOps
 * Scalable AI Applications
 * Data Engineering
-
----
-
-## 🏅 Certifications
-
-*  Business Intelligence & Analytics | NPTEL – Silver 
-*  Python for Data Science | NPTEL – Elite 
-*  Generative AI for Everyone- Deeplearning.AI 
-*  Introduction to Machine Learning | NPTEL 
-*  Cambridge English Empower Level C1 Course | Cambridge University 
-*  Getting Started with Artificial Intelligence | IBM
 
 ---
 
